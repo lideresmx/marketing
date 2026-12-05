@@ -32,7 +32,7 @@ El sitio compilado se genera en `dist/`.
 2. Publicar los textos legales reales y enlazarlos desde el pie de página. Los enlaces actuales abren un correo como marcador temporal.
 3. Confirmar el correo comercial y, si se desea, agregarlo a la sección de contacto.
 4. Revisar las imágenes remotas y reemplazarlas por fotografías con licencia adecuada o imágenes propias.
-5. El formulario abre WhatsApp al número configurado `+52 951 172 9304`; no almacena datos en un servidor.
+5. El formulario abre WhatsApp al número configurado `+52 951 000 0000`; no almacena datos en un servidor.
 
 ## Portafolio: enlaces externos
 
