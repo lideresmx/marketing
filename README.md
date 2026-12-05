@@ -35,7 +35,5 @@ El sitio compilado se genera en `dist/`.
 5. El formulario abre WhatsApp al número configurado `+52 951 172 9304`; no almacena datos en un servidor.
 
 ## Portafolio: enlaces externos
-- Menú digital para restaurante: https://menu-rho-lyart.vercel.app/
-- Página web para hotel: https://hotelsantodomingo.com.mx/
 
 Las dos primeras tarjetas abren los sitios externos en una pestaña nueva. Las otras tres tarjetas dirigen al formulario de contacto. La inclusión de enlaces externos no implica por sí misma que LMDi sea titular de esos sitios; verifica los derechos de uso y la relación comercial antes de presentar los sitios como casos propios.
